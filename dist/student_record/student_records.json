@@ -1,0 +1,30 @@
+[
+    {
+        "name": "Mehedi AL Mohan",
+        "gender": "Male",
+        "student_id": "232-35-180",
+        "grade": "3.51",
+        "phone": 1540035399
+    },
+    {
+        "name": "Afria Olin",
+        "gender": "Female",
+        "student_id": "223-56-890",
+        "grade": "3.78",
+        "phone": 1581663047
+    },
+    {
+        "name": "Asfia Orin",
+        "gender": "Female",
+        "student_id": "262-54-667",
+        "grade": "3.23",
+        "phone": 1300200809
+    },
+    {
+        "name": "Nahida Sharmin",
+        "gender": "Female",
+        "student_id": "221-23-678",
+        "grade": "3.67",
+        "phone": 1234567834
+    }
+]
